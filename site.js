@@ -57,13 +57,21 @@ var STORES = {
     update();
   }
 
-  // a refresh starts at the top of the page, not wherever you had scrolled to
+  // a refresh starts at the top of the page; back and forward still return you to where you were
   try {
-    var nav0 = performance.getEntriesByType('navigation')[0];
-    if (nav0 && nav0.type === 'reload') {
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var key = 'jot-scroll:' + location.pathname;
+    var navType = (performance.getEntriesByType('navigation')[0] || {}).type;
+    window.addEventListener('pagehide', function () { try { sessionStorage.setItem(key, String(window.scrollY)); } catch (e) {} });
+    var jump = function (y) { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); };
+    var settle = function (y) { jump(y); requestAnimationFrame(function () { jump(y); }); setTimeout(function () { jump(y); }, 120); };
+    if (navType === 'reload') {
       if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-      window.scrollTo(0, 0);
+      settle(0);
+      window.addEventListener('load', function () { settle(0); });
+    } else if (navType === 'back_forward') {
+      var saved = 0; try { saved = parseFloat(sessionStorage.getItem(key)) || 0; } catch (e) {}
+      window.addEventListener('load', function () { settle(saved); });
     }
   } catch (e) {}
 
