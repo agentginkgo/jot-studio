@@ -57,6 +57,16 @@ var STORES = {
     update();
   }
 
+  // a refresh starts at the top of the page, not wherever you had scrolled to
+  try {
+    var nav0 = performance.getEntriesByType('navigation')[0];
+    if (nav0 && nav0.type === 'reload') {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      window.scrollTo(0, 0);
+    }
+  } catch (e) {}
+
   // the header (logo and pill) slides away as you scroll down and comes straight back as soon as you scroll up
   var head = document.querySelector('header.top');
   if (head) {
