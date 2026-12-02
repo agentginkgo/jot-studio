@@ -198,6 +198,6 @@ html:not(.js) .sticky .device .screen img:first-child { opacity: 1; }
 .brand .logo { flex: none; width: auto; max-width: none; }
 @media (max-width: 480px) {
   header.top { width: calc(100% - 32px); gap: 8px; }
-  .brand .logo { height: clamp(20px, 6.8vw, 26px); }
-  nav a { font-size: 13px; padding: 6px 9px; }
+  .brand .logo { height: clamp(18px, 5.6vw, 32px); }
 }
+@media (max-width: 340px) { nav a { font-size: 13px; padding: 6px 9px; } }
