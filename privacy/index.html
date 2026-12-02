@@ -4,25 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Jōt</title>
-<style>
-  :root { --bg: #f5f3f1; --text: #1d1d1f; --soft: #6e6e73; --green: #3f6a4c; --line: #e5e5e5; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #1b1a19; --text: #f0ede9; --soft: #a6a29d; --green: #8cc09a; --line: #3a3734; } }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
-  h1 { font: 600 34px/1.2 "New York", Georgia, serif; margin: 0 0 4px; }
-  h2 { font-size: 20px; margin: 36px 0 8px; }
-  p, li { margin: 8px 0; }
-  .soft { color: var(--soft); }
-  a { color: var(--green); }
-  .back { margin: 0 0 28px; font-size: 15px; }
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
-</style>
+<meta name="description" content="How Jōt handles your journal: what it keeps, where, and who else sees it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy · Jōt">
+<meta property="og:description" content="How Jōt handles your journal: what it keeps, where, and who else sees it.">
+<meta property="og:image" content="https://jotventure.com/images/og.jpg">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<main>
-<p class="back"><a href="../">← Jōt Studio</a></p>
-<h1>Privacy Policy</h1>
-<p class="soft">Last updated November 18, 2026</p>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../" aria-label="Jōt Studio home"><picture><source srcset="../images/jot-studio-dark.png" media="(prefers-color-scheme: dark)"><img class="logo" src="../images/jot-studio-light.png" alt="Jōt Studio" height="32"></picture></a>
+    <nav aria-label="Legal"><a href="../privacy/" class="active" aria-current="page">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></nav>
+  </header>
+
+  <main class="doc doc-privacy">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated November 18, 2026</p>
+    <div class="text">
 <p>Who we are: Jōt ("we", "us"). Contact: support@jotventure.com</p>
 <p>Jōt is a journal. What you write is personal, so this policy says plainly what Jōt keeps, where, and who else sees it.</p>
 <h2>On your iPhone</h2>
@@ -73,7 +75,14 @@
 <p>If you send feedback from Settings, we receive what you write, any screenshots you choose to attach (they arrive in our email and are not stored by Jōt), the app and iOS versions and your plan, and (if you are signed in) your account email so we can reply, and we use them only to reply and to improve Jōt. Nothing from your journal is sent. If you email us another way, we receive your email address and what you write.</p>
 <h2>Contact</h2>
 <p>Jōt, support@jotventure.com</p>
-<footer><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Service</a> · <a href="../support/">Support</a></footer>
-</main>
+    </div>
+  </main>
+
+  <footer>
+    <span>Jōt is made by <a href="../">Jōt Studio</a></span>
+    <span><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></span>
+  </footer>
+</div>
+<script src="../site.js"></script>
 </body>
 </html>
