@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <title>Jōt Studio · Work</title>
-<meta name="description" content="Jōt Studio — a portfolio of products, including Jōt, the AI-powered journaling app.">
+<meta name="description" content="Jōt Studio — apps designed and built by a product designer, starting with Jōt, a journal that grows with you.">
 <style>
 @font-face{font-family:'Barlow';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/barlow-italic-400.woff2) format('woff2');}
 @font-face{font-family:'Barlow';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/barlow-italic-500.woff2) format('woff2');}
@@ -23,6 +25,7 @@
   .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
   header.top { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
   .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+  .brand .logo { height: 30px; width: auto; display: block; }
   .brand .mark { width: 34px; height: 34px; border-radius: 10px; background: var(--green); color: var(--bg); display: grid; place-items: center; font: italic 500 24px/1 var(--ny); padding-bottom: 3px; }
   .brand .word { font: 600 21px/1 var(--ny); letter-spacing: -.01em; }
   .brand .word span { font-weight: 400; font-style: italic; color: var(--soft); }
@@ -67,14 +70,14 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="./" aria-label="Jōt Studio home"><span class="mark" aria-hidden="true">j</span><span class="word">Jōt <span>Studio</span></span></a>
+    <a class="brand" href="./" aria-label="Jōt Studio home"><picture><source srcset="images/jot-logo-dark.png" media="(prefers-color-scheme: dark)"><img class="logo" src="images/jot-logo-light.png" alt="Jōt" height="30"></picture><span class="word"><span>Studio</span></span></a>
     <nav><a href="#work">Work</a><a href="#about">About</a><a href="support/">Contact</a></nav>
   </header>
 
   <div class="hero">
     <p class="eyebrow">Portfolio</p>
     <h1>Jōt Studio</h1>
-    <p class="lede">Designing thoughtful software that makes life a little easier, more meaningful, and more human.</p>
+    <p class="lede">Apps designed and built by a product designer.</p>
   </div>
 
   <section id="work">
@@ -102,7 +105,7 @@
 
   <section id="about" class="about">
     <h2>About</h2>
-    <p><span class="ny">Jōt Studio</span> is an independent product studio creating calm, personal tools. Our first app, Jōt, is a journal that grows with you.</p>
+    <p><span class="ny">Jōt Studio</span> is an independent product studio founded by a product designer trained in industrial design and human-computer interaction. Each app is designed and built by the founder, starting with Jōt, a journal that grows with you.</p>
   </section>
 
   <footer>
