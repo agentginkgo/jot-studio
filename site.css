@@ -118,7 +118,7 @@ footer a:first-child { margin-left: 0; }
 .jhero h1 { font-size: clamp(42px, 7.6vw, 104px); max-width: 1000px; margin: 0 auto; }
 .jhero .lede { margin: 24px auto 0; text-align: center; }
 .jhero .stores { justify-content: center; }
-.jhero .stage { position: relative; width: 100vw; margin-left: calc(50% - 50vw); --mw: clamp(170px, 28vw, 380px); height: calc(var(--mw) * 2.174 + 150px); padding-top: 16px; box-sizing: border-box; margin-top: 48px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; gap: clamp(8px, 3vw, 40px); }
+.jhero .stage { position: relative; width: 100vw; margin-left: calc(50% - 50vw); --mw: clamp(170px, 28vw, 380px); height: calc(var(--mw) * 2.174 + 240px); padding-top: 16px; box-sizing: border-box; margin-top: 48px; margin-bottom: -90px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; gap: clamp(8px, 3vw, 40px); }
 .jhero .device { --dw: clamp(150px, 24vw, 330px); transform: translateY(calc(var(--py, 0px) * var(--s, 0))); }
 .jhero .device.l { margin-top: 70px; transform: translateY(calc(var(--py, 0px) * -.10)) rotate(-5deg); }
 .jhero .device.r { margin-top: 70px; transform: translateY(calc(var(--py, 0px) * -.10)) rotate(5deg); }
