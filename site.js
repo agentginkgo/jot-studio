@@ -63,7 +63,8 @@ var STORES = {
     var key = 'jot-scroll:' + location.pathname;
     var navType = (performance.getEntriesByType('navigation')[0] || {}).type;
     window.addEventListener('pagehide', function () { try { sessionStorage.setItem(key, String(window.scrollY)); } catch (e) {} });
-    var settle = function (y) { window.scrollTo(0, y); requestAnimationFrame(function () { window.scrollTo(0, y); }); };
+    var jump = function (y) { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); };
+    var settle = function (y) { jump(y); requestAnimationFrame(function () { jump(y); }); setTimeout(function () { jump(y); }, 120); };
     if (navType === 'reload') {
       if (location.hash) history.replaceState(null, '', location.pathname + location.search);
       settle(0);
